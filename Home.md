@@ -6,5 +6,5 @@
 ### [Schema](https://github.com/RedCMD/TmLanguage-Syntax-Highlighter/blob/main/vscode.tmLanguage.schema.json)
 
 If you wish for me to prioritize any certain part, just create an issue at:  
-https://github.com/RedCMD/TmLanguage-Syntax-Highlighter/issues.  
+https://github.com/RedCMD/TmLanguage-Syntax-Highlighter/issues  
 Should I create a `[Documentation] Issues` issue?  
